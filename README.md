@@ -16,12 +16,19 @@ A practical guide to investigating suspicious emails and network traffic, built 
 
 ## Case studies
 
-Investigations and projects from my own lab.
+Investigations from my own lab, applying the guides above.
 
-| # | Case study | What it shows |
-|---|---|---|
-| 1 | [Phishing: overturning an automated "benign" verdict](case-studies/01-phishing-credential-submission.md) | Finding submitted credentials that automation missed, then containing the account and removing the email |
-| 2 | [Connecting servers to Microsoft Sentinel with Azure Arc](case-studies/02-azure-arc-sentinel.md) | Collecting Windows, Linux and Docker logs, and finding out why login events were missing |
+| Case study | What it shows |
+|---|---|
+| [Phishing: overturning an automated "benign" verdict](case-studies/01-phishing-credential-submission.md) | Finding submitted credentials that automation missed, then containing the account and removing the email |
+
+## Related project
+
+Built and configured in my own lab.
+
+| Project | What it shows |
+|---|---|
+| [Connecting servers to Microsoft Sentinel with Azure Arc](https://github.com/isaacmyrrh20-cyber/Microsoft-Sentinel-with-Azure-Arc) | Collecting Windows, Linux and Docker logs, and finding out why login events were missing |
 
 ## The approach in one line
 
