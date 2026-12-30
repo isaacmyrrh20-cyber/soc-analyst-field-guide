@@ -16,11 +16,12 @@ A practical guide to investigating suspicious emails and network traffic, built 
 
 ## Case studies
 
-Full investigations from my own lab, applying the guides above.
+Investigations and projects from my own lab.
 
 | # | Case study | What it shows |
 |---|---|---|
 | 1 | [Phishing: overturning an automated "benign" verdict](case-studies/01-phishing-credential-submission.md) | Finding submitted credentials that automation missed, then containing the account and removing the email |
+| 2 | [Connecting servers to Microsoft Sentinel with Azure Arc](case-studies/02-azure-arc-sentinel.md) | Collecting Windows, Linux and Docker logs, and finding out why login events were missing |
 
 ## The approach in one line
 
@@ -39,7 +40,7 @@ Alert (SIEM / EDR / IDS)
 
 ## Tools referenced
 
-Wireshark, CyberChef, VirusTotal, URLScan, MXToolbox, WHOIS, Microsoft Defender XDR (Threat Explorer, Advanced Hunting), Microsoft Entra ID, Microsoft Sentinel, Exchange Online PowerShell.
+Wireshark, CyberChef, VirusTotal, URLScan, MXToolbox, WHOIS, Microsoft Defender XDR (Threat Explorer, Advanced Hunting), Microsoft Entra ID, Microsoft Sentinel, Azure Arc, Exchange Online PowerShell.
 
 ## About
 
