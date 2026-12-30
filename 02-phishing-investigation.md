@@ -119,3 +119,7 @@ UrlClickEvents
 | Emails in packet captures | Wireshark (Follow > TCP Stream, File > Export Objects > IMF) |
 | Scope and response in Microsoft 365 | Defender Threat Explorer, Advanced Hunting, Entra admin centre |
 | Report phishing (UK) | report@phishing.gov.uk |
+
+## See it in practice
+
+[Case study: overturning an automated "benign" verdict](case-studies/01-phishing-credential-submission.md) applies these steps to a simulated phishing attack in my lab.

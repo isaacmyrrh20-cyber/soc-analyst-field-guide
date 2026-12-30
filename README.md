@@ -14,6 +14,14 @@ A practical guide to investigating suspicious emails and network traffic, built 
 | 4 | [Wireshark detection filters](04-wireshark-detections.md) | Scans, ARP poisoning, host identification, DNS/ICMP tunnelling, FTP, HTTP, Log4j, HTTPS, credentials |
 | 5 | [Investigation walkthroughs](05-investigation-walkthroughs.md) | Step-by-step reasoning from anomaly to proof |
 
+## Case studies
+
+Full investigations from my own lab, applying the guides above.
+
+| # | Case study | What it shows |
+|---|---|---|
+| 1 | [Phishing: overturning an automated "benign" verdict](case-studies/01-phishing-credential-submission.md) | Finding submitted credentials that automation missed, then containing the account and removing the email |
+
 ## The approach in one line
 
 **Know what normal looks like → spot what isn't → narrow it down → look inside → form a hypothesis → prove it → act.**
@@ -31,7 +39,7 @@ Alert (SIEM / EDR / IDS)
 
 ## Tools referenced
 
-Wireshark, CyberChef, VirusTotal, URLScan, MXToolbox, WHOIS, Microsoft Defender XDR (Threat Explorer, Advanced Hunting), Microsoft Entra ID, Microsoft Sentinel.
+Wireshark, CyberChef, VirusTotal, URLScan, MXToolbox, WHOIS, Microsoft Defender XDR (Threat Explorer, Advanced Hunting), Microsoft Entra ID, Microsoft Sentinel, Exchange Online PowerShell.
 
 ## About
 
